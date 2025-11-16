@@ -1,0 +1,174 @@
+/* --- Header Styles --- */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ffffff; /* Pure white background */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+/* --- Logo --- */
+.logo {
+  /* CORRECTED PATH: Removed '/public' */
+  background-image: url('/public/images/logo.png');
+  
+  /* These properties are important for a background image to display correctly */
+  background-size: contain;      /* Scales the image to fit inside the div */
+  background-repeat: no-repeat;   /* Prevents the image from tiling */
+  background-position: left center; /* Centers the image horizontally */
+
+  /* You MUST set a width and height for the logo to be visible */
+  height: 60px; /* Adjust this height to fit your design */
+  width: 200px; /* Adjust this width to fit your design */
+  
+  /* --- THIS IS THE LINE TO MOVE THE LOGO --- */
+  margin-left: 1cm; /* Moves the logo 3cm to the right */
+  
+  /* Other styles from before */
+  text-decoration: none;
+  letter-spacing: 1px;
+  transition: opacity 0.3s ease;
+}
+
+.logo:hover {
+  opacity: 0.8;
+}
+
+/* --- Navigation Menu --- */
+.nav-menu ul {
+  display: flex;
+  gap: 35px; /* Spacing between nav items */
+  align-items: center;
+}
+
+.nav-menu a {
+  font-weight: 500;
+  color: var(--dark-color); /* Dark text color */
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.nav-menu a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 50%;
+  background-color: var(--primary-color);
+  transition: all 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* --- Header Actions (Buttons) --- */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Spacing between buttons */
+}
+
+/* Base Button Styles (these should be in globals.css, but repeated for clarity) */
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+/* Primary Button (Solid Orange) */
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border: 2px solid var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: #e66a0f; /* Darker orange on hover */
+  border-color: #e66a0f;
+}
+
+/* Outline Button */
+.btn-outline {
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+}
+
+.btn-outline:hover {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+
+/* Account Link for logged-in users */
+.account-link {
+  color: var(--dark-color);
+  font-weight: 500;
+  text-decoration: none;
+  padding: 10px 0;
+  transition: color 0.3s ease;
+}
+
+.account-link:hover {
+  color: var(--primary-color);
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+  .nav-menu ul {
+    gap: 25px;
+  }
+  .header-actions {
+    gap: 10px;
+  }
+  .btn {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px 0;
+  }
+
+  .nav-menu ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  
+  .logo {
+    margin-left: 0; /* Reset the 3cm margin for smaller screens */
+    background-position: center center; /* Center the background image */
+    margin: 0 auto 15px auto; /* Center the div itself */
+  }
+}

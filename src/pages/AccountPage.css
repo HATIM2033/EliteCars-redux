@@ -1,0 +1,47 @@
+.account-page {
+  padding: 30px 0;
+}
+
+.account-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.account-section {
+  background-color: var(--secondary-color);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.appointments-tabs {
+  margin-top: 20px;
+}
+
+.tab-content {
+  margin-bottom: 30px;
+}
+
+.appointments-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.appointment-card {
+  background-color: var(--light-color);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.appointment-card h4 {
+  margin-bottom: 10px;
+  color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+  .appointments-list {
+    grid-template-columns: 1fr;
+  }
+}

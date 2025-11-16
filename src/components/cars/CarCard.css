@@ -1,0 +1,76 @@
+.car-card {
+  background-color: var(--secondary-color);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+}
+
+.car-image {
+  height: 200px;
+  overflow: hidden;
+}
+
+.car-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.car-info {
+  padding: 20px;
+}
+
+.car-info h3 {
+  margin-bottom: 10px;
+  color: var(--dark-color);
+}
+
+.car-info p {
+  margin-bottom: 5px;
+  color: var(--gray-color);
+}
+
+.car-price {
+  font-weight: bold;
+  color: var(--primary-color);
+  margin: 10px 0;
+}
+
+.favorite-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+  border: none;
+  border-radius: 50%; /* Makes it a circle */
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  z-index: 10;
+}
+
+.favorite-btn i {
+  font-size: 18px;
+  color: rgb(255, 123, 0); /* Default grey color for empty heart */
+  transition: color 0.2s ease-in-out;
+}
+
+/* --- Style for when the car IS a favorite --- */
+.favorite-btn.active i,
+.favorite-btn:hover i {
+  color: rgb(255, 123, 0); /* Orange color for filled/hovered heart */
+}
+
+.favorite-btn:hover {
+  background-color: rgb(255, 255, 255);
+  transform: scale(1.1);
+}

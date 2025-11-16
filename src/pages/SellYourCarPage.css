@@ -1,0 +1,25 @@
+.sell-your-car-page {
+  padding: 30px 0;
+}
+
+.sell-car-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.sell-car-info {
+  background-color: var(--secondary-color);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.sell-car-info h2 {
+  margin-bottom: 15px;
+  color: var(--primary-color);
+}
+
+.sell-car-info p {
+  color: var(--gray-color);
+}

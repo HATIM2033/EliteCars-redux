@@ -1,0 +1,150 @@
+/* --- Footer Styles --- */
+.footer {
+  background-color: #333333; /* Dark grey background */
+  color: #f0f0f0; /* Light grey text for readability */
+  padding: 60px 0 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* Align items to the top */
+  gap: 70px;
+  margin-bottom: 40px;
+  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px; /* Ensures sections don't get too narrow */
+}
+
+/* --- Footer Logo & About --- */
+.footer-logo {
+  /* CHANGE THIS PATH to your logo image */
+  background-image: url('/public/images/logo-white.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: left center;
+  
+  height: 170px; /* Adjust height as needed */
+  margin-bottom: 5px;
+  max-width: 200px; /* Adjust width as needed */
+
+  /* --- THIS IS THE NEW LINE --- */
+  margin-left: 3cm; /* Moves the logo 3cm to the right */
+}
+
+
+.footer-logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--primary-color); /* Orange color */
+  margin-bottom: 1px;
+  letter-spacing: 1px;
+  margin-left: 3cm; /* You can also add it here for a text logo */
+}
+
+
+.footer-about p {
+  line-height: 1.7;
+  color: #cccccc; /* Slightly darker text for description */
+}
+
+/* --- Footer Headings & Links --- */
+.footer-section h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: var(--primary-color); /* Orange color for headings */
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-section h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 2px;
+  background-color: var(--primary-color);
+}
+
+.footer-section p {
+  margin-bottom: 12px;
+  color: #f0f0f0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-section .fas {
+  color: var(--primary-color); /* Orange color for icons */
+  width: 18px;
+  text-align: center;
+}
+
+/* --- Map Section --- */
+.map-container {
+  margin-top: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  border: 2px solid #444444;
+}
+
+.map-image {
+  /* CHANGE THIS PATH to your map image */
+  background-image: url('/public/images/agadir-map.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* IMPORTANT: A div with only a background needs a set height to be visible */
+  height: 200px; /* Adjust this height as needed */
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.map-image:hover {
+  transform: scale(1.02);
+}
+
+/* --- Footer Bottom --- */
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #444444;
+  color: #aaaaaa;
+  font-size: 14px;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-section {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .footer-section h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .footer-section p {
+    justify-content: center;
+  }
+  
+  .footer-logo {
+    background-position: center center;
+    margin: 0 auto 15px auto;
+    margin-left: 0; /* Resetting margin for mobile view to keep it centered */
+  }
+}

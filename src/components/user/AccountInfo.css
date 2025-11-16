@@ -1,0 +1,29 @@
+.account-info {
+  margin-bottom: 30px;
+}
+
+.account-info h2 {
+  margin-bottom: 20px;
+  color: var(--dark-color);
+}
+
+.info-card {
+  background-color: var(--light-color);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-weight: bold;
+}
